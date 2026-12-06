@@ -1,0 +1,329 @@
+/* 
+#7a0d16 (main red) 
+#611c48 (purple-y)
+#611c4890 (purple, opaque)
+#125450 (dark blue)
+#DEE5DD (light sage)
+#8fa38a (sage)
+#b0d633 (neon green)
+*/
+ body {
+    /* background-image: url('background1.jpg'); */
+    background-color: #DEE5DD;
+    color: black;
+    padding: 0px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.header {
+  display: flex;
+  justify-content: center;
+  background-color: #125450;
+  padding: 10px;
+}
+.text{
+  font-style: italic;
+  position: static;
+  text-align:center;
+  color: black;
+  top:100px;
+  padding: 20px;
+  background-color: #b0d633;
+}
+.image{
+  background:url('background2-1.jpg') no-repeat;
+  background-size:100%;
+  padding-top:50%;  /*(bg image width/ bg image height) 100*/
+}
+/*nav bar start*/  
+.navbar {
+  overflow: hidden;
+  background-color: #125450;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+.navbar a {
+  float: left;
+  font-size: 20px;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+.dropdown {
+  float: left;
+  overflow: hidden;
+}
+.dropdown .dropbtn {
+  font-size: 20px;  
+  border: none;
+  outline: none;
+  color: white;
+  padding: 14px 30px;
+  background-color: inherit;
+  font-family: inherit;
+  margin: 0;
+}
+.navbar a:hover, .dropdown:hover .dropbtn {
+  background-color: #b0d633;
+  color: black;
+}
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f9f9f9;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 1;
+}
+.dropdown-content a {
+  float: none;
+  color: black;
+  padding: 12px 30px;
+  text-decoration: none;
+  display: block;
+  text-align: left;
+}
+.dropdown-content a:hover {
+  background-color: #ddd;
+}
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+/* navbar end!!! */
+
+/*explore box start*/
+.container { 
+  display: grid;
+  grid-template-areas:
+  'resource'
+  'resource'
+  'resource';
+  gap: 10px;
+  padding:20px;
+  margin-bottom:20px; 
+  text-align: center;
+  grid-template-columns: auto auto;
+  grid-template-rows: auto auto; /*not really makign a difference I don't think? */
+  border-radius: 25px;
+}
+.resource0 {
+	padding:30px;
+    display: grid;
+    padding:10px;
+    margin-bottom:10px; 
+    grid-column: auto;
+    grid-row: auto;
+    text-align: center;
+    background-color:#125450;
+}
+.resource1 {
+	padding:30px;
+    display: grid;
+    padding:10px;
+    margin-bottom:10px; 
+    grid-column: auto;
+    grid-row: auto;
+    text-align: center;
+    background-color:#611c48;
+    color: white;
+}
+.resource {
+    background-color: #611c4890;
+	  padding:30px;
+    grid-template-columns: auto auto auto;
+    grid-template-rows: auto auto auto;
+    border-radius: 25px;
+}
+.resource button {
+    border: none;
+    outline: none;
+    color: black;
+    padding: 14px 16px;
+    background-color: inherit;
+    margin: 0;
+}
+.resource button:hover {
+    background-color: #7a0d16;
+    color: black;
+}
+/*explore box end*/
+
+/*art beyond canvas start */
+.container1 { /*this is the art beyond canvas box*/
+  display: grid;
+  gap: 0px;
+  padding:10px;
+  margin-bottom:0px; 
+  grid-template-columns: auto auto auto;
+  grid-template-rows: auto auto auto;
+} 
+.container1 h1 {
+  display: flex;
+  justify-content: center;
+  grid-column: 1/span 3;
+}
+.container1 p {
+  display: flex; /*not working*/
+  justify-content: center; /*not working*/
+  grid-column: 1 /span 3;
+}
+.container1 button {
+  background-color: #125450;
+  border: none;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  grid-column: 2/span 1
+}
+.container1 button:hover { /*within the art beyond canvas box */
+    background-color: #7a0d16;
+    color: black;
+}
+/*art beyond canvas end*/
+
+/*about page start*/
+.aboutbanner {
+  background:url('GalleryGoLogo2.png') no-repeat;
+  background-size:100%;
+  height:0;
+  padding-top:50%;   /*  (bg image width/ bg image height) * 100*/
+}
+/*image is cut off on top and bottom when shrinking page*/
+.container2 { 
+  display: grid;
+  gap: 10px;
+  padding:20px;
+  margin-bottom:20px; 
+  grid-template-columns: auto;
+  grid-template-rows: auto;
+  text-align: center;
+}
+div.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+}
+
+div.gallery-item {
+  margin: 5px;
+  border: 1px solid #ccc;
+  width: calc(25% - 20px);
+}
+
+div.gallery-item img {
+  width: 100%;
+  height: auto;
+}
+
+div.gallery-item div.desc {
+  padding: 15px;
+  text-align: center;
+}
+.explore { 
+  display: grid;
+  grid-template-areas:
+  'resource'
+  'resource'
+  'resource';
+  gap: 10px;
+  padding:20px;
+  margin-bottom:20px; 
+  text-align: center;
+  grid-template-columns: auto auto auto;
+  grid-template-rows: auto auto auto; /*not really makign a difference I don't think? */
+  border-radius: 25px;
+}
+
+/*about page end*/
+footer {
+    background-color: #b0d633;
+    border-radius: 25px;
+    margin: 10px;
+    padding: 10px;
+    color: #000000;
+    text-align: left; /* can't get this to hang left since adding in the h3 center  to get other text to center*/
+}
+/* tutorial page design start*/
+/* Ensure proper sizing */
+* {
+  box-sizing: border-box;
+}
+
+/* Column container */
+.row {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+/* Create two unequal columns that sits next to each other */
+/* Sidebar/left column */
+.side {
+  flex: 30%; /* Set the width of the sidebar */
+  padding: 20px; /* Some padding */
+  background-color: #8fa38a;
+  border-radius: 25px;
+}
+
+/* Main column */
+.main {
+  flex: 70%; /* Set the width of the main content */
+  padding: 20px; /* Some padding */
+}
+.bottom {
+  padding: 20px;
+  margin: 10px;
+  border-radius: 25px;
+  text-align: center;
+  background-color: #b0d633;
+}
+/* tutorial page design end*/
+/* responsive design */
+@media screen and (max-width: 1000px) { 
+  .image {
+    height: auto;
+  }
+   .row {
+    flex-direction: column;
+  }
+  div.gallery-item {
+    width: calc(50% - 20px);
+  }
+}
+@media screen and (max-width: 600px) {
+  .container {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row; /* this is not working, trying to have procreate and felting boxes stack on smaller screen */
+  }
+  .resource {
+    padding: 10px;
+    text-align: center;  
+    flex: 33.3%;
+    flex-direction: row;/* this is not working, trying to have procreate and felting boxes stack on smaller screen + boxes on about page */
+  }
+  .gallery-item {
+    display: none;
+    }
+  .text{
+    display: none;
+    }
+  .navbar a {
+    float: none;
+    width: 100%;
+  }
+  div.gallery-item {
+    width: calc(100% - 20px);
+  }
+}
+
+table, th, td {
+  border:1px solid black;
+}
+table {
+  width: 100%;
+}
