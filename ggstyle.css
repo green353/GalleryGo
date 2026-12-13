@@ -294,6 +294,11 @@ footer {
   }
 }
 @media screen and (max-width: 600px) {
+	.navbar a:not(:first-child) {display: none;}
+	.navbar a.icon {
+		float: right;
+		display: block;
+	}
   .container {
     display: flex;
     flex-wrap: wrap;
