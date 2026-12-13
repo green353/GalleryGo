@@ -238,7 +238,13 @@ div.gallery-item div.desc {
   grid-template-rows: auto auto auto; /*not really makign a difference I don't think? */
   border-radius: 25px;
 }
-
+.resource4 {
+    background-color: #611c4890;
+    padding:30px;
+    grid-template-columns: auto auto auto;
+    grid-template-rows: auto auto auto;
+    border-radius: 25px;
+}
 /*about page end*/
 footer {
     background-color: #b0d633;
@@ -295,11 +301,11 @@ footer {
   }
 }
 @media screen and (max-width: 600px) {
-	.navbar a:not(:first-child) {display: none;}
-	.navbar a.icon {
-		float: right;
-		display: block;
-	}
+.navbar a:not(:first-child) {display: none;}
+.navbar a.icon {
+	float: right;
+	display: block;
+}
   .container {
     display: flex;
     flex-wrap: wrap;
@@ -311,6 +317,9 @@ footer {
     flex: 33.3%;
     flex-direction: row;/* this is not working, trying to have procreate and felting boxes stack on smaller screen + boxes on about page */
   }
+.resource4 .hide-on-shrink {
+display: none;
+}
   .gallery-item {
     display: none;
     }
